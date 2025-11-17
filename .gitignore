@@ -1,0 +1,17 @@
+# Python
+*.pyc
+__pycache__/
+
+# Local env files
+.env
+.env.*
+secrets/
+
+# Airflow
+airflow.cfg
+unittests.cfg
+logs/
+dags/__pycache__/
+
+# OS
+.DS_Store
